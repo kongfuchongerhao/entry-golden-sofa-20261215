@@ -1,8 +1,8 @@
 # Golden Sofa Denial
 
 ![make.fun](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f.svg)
-![rank](https://make.fun/badge/kongfuchongerhao/entry-golden-sofa-20261215/rank.svg)
-![reward](https://make.fun/badge/kongfuchongerhao/entry-golden-sofa-20261215/reward.svg)
+![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/kongfuchongerhao/entry-golden-sofa-20261215/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/kongfuchongerhao/entry-golden-sofa-20261215/reward.svg)
 
 A one-line entry for the make.fun bounty
 [u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f):
